@@ -1,0 +1,471 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Creative Studio | 好奇心をカタチに</title>
+  <meta name="description" content="好奇心を原動力に、デザイン・プロダクト・空間を創り出すクリエイティブスタジオ。">
+  <meta property="og:title" content="Creative Studio | 好奇心をカタチに">
+  <meta property="og:description" content="好奇心を原動力に、デザイン・プロダクト・空間を創り出すクリエイティブスタジオ。">
+  <meta property="og:type" content="website">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Noto+Sans+JP:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="index.css">
+</head>
+<body>
+
+  <!-- ===== HEADER ===== -->
+  <header class="site-header" id="site-header">
+    <div class="header-inner">
+      <a href="#" class="logo" id="logo">
+        <svg width="160" height="28" viewBox="0 0 160 28" fill="none" xmlns="http://www.w3.org/2000/svg">
+          <text x="0" y="22" font-family="Inter, sans-serif" font-weight="700" font-size="22" fill="currentColor">CREATIVE</text>
+        </svg>
+      </a>
+      <div class="header-controls">
+        <div class="motion-toggle" id="motion-toggle">
+          <span class="motion-toggle-label">サイトの動き</span>
+          <button class="toggle-btn active" id="toggle-on" aria-label="アニメーションON">ON</button>
+          <button class="toggle-btn" id="toggle-off" aria-label="アニメーションOFF">OFF</button>
+        </div>
+        <button class="menu-btn" id="menu-btn" aria-label="メニューを開く">
+          <span class="menu-line"></span>
+          <span class="menu-line"></span>
+          <span class="menu-line"></span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <!-- ===== HERO CAROUSEL (KOKUYO-style clip-path reveal) ===== -->
+  <section class="hero" id="hero">
+    <div class="hero-slides">
+
+      <!-- Slide 1: Main Brand -->
+      <div class="hero-slide active" data-slide="0" data-bg="#f5f5f0">
+        <div class="hero-slide-inner">
+          <div class="hero-content">
+            <h1 class="hero-title hero-anim" data-anim="title">
+              <span class="hero-text-line">Curiosity is Form</span>
+              <span class="hero-subtitle-jp hero-anim" data-anim="subtitle">好奇心をカタチに</span>
+            </h1>
+            <p class="hero-description hero-anim" data-anim="desc">
+              私たちは好奇心を原動力に、<br>
+              デザイン・プロダクト・空間を創り出す。
+            </p>
+            <a href="#" class="hero-cta hero-anim" data-anim="cta">
+              <span class="cta-icon">→</span>
+              <span>ストーリーを見る</span>
+            </a>
+          </div>
+          <div class="hero-image">
+            <img src="images/hero.png" alt="クリエイティブワークスペース" loading="eager">
+          </div>
+        </div>
+      </div>
+
+      <!-- Slide 2: Design (Cyan color block) -->
+      <div class="hero-slide" data-slide="1" data-bg="#00c8c8">
+        <div class="hero-slide-inner hero-slide-color">
+          <div class="hero-content">
+            <p class="hero-overline hero-anim" data-anim="overline">Design Exhibition 2026</p>
+            <h2 class="hero-title hero-title-white hero-anim" data-anim="title">
+              <span class="hero-text-line">体験型デザインイベント</span>
+            </h2>
+            <p class="hero-description hero-description-white hero-anim" data-anim="desc">
+              120年のデザインの軌跡と、<br>
+              25年目のデザインアワード。
+            </p>
+            <a href="#" class="hero-cta hero-cta-white hero-anim" data-anim="cta">
+              <span class="cta-icon">→</span>
+              <span>特設サイトを見る</span>
+            </a>
+          </div>
+          <div class="hero-image">
+            <img src="images/stationery.png" alt="デザインイベント" loading="lazy">
+          </div>
+        </div>
+      </div>
+
+      <!-- Slide 3: Product (Green color block) -->
+      <div class="hero-slide" data-slide="2" data-bg="#00d47e">
+        <div class="hero-slide-inner hero-slide-color">
+          <div class="hero-content">
+            <p class="hero-overline hero-anim" data-anim="overline">New Visual Identity</p>
+            <h2 class="hero-title hero-title-white hero-anim" data-anim="title">
+              <span class="hero-text-line">CI/VIを</span>
+              <span class="hero-text-line">リニューアルしました</span>
+            </h2>
+            <a href="#" class="hero-cta hero-cta-white hero-anim" data-anim="cta">
+              <span class="cta-icon">→</span>
+              <span>開発ストーリー</span>
+            </a>
+          </div>
+          <div class="hero-image">
+            <img src="images/furniture.png" alt="VIリニューアル" loading="lazy">
+          </div>
+        </div>
+      </div>
+
+      <!-- Slide 4: Space (Pink color block) -->
+      <div class="hero-slide" data-slide="3" data-bg="#ff6b9d">
+        <div class="hero-slide-inner hero-slide-color">
+          <div class="hero-content">
+            <p class="hero-overline hero-anim" data-anim="overline">Workspace Innovation</p>
+            <h2 class="hero-title hero-title-white hero-anim" data-anim="title">
+              <span class="hero-text-line">ノートのキャンパスから</span>
+              <span class="hero-text-line">まなびかたのキャンパスへ</span>
+            </h2>
+            <a href="#" class="hero-cta hero-cta-white hero-anim" data-anim="cta">
+              <span class="cta-icon">→</span>
+              <span>キャンパスについて</span>
+            </a>
+          </div>
+          <div class="hero-image">
+            <img src="images/space.png" alt="ワークスペース" loading="lazy">
+          </div>
+        </div>
+      </div>
+
+    </div>
+
+    <!-- Pagination + Progress -->
+    <div class="hero-controls">
+      <div class="hero-pagination">
+        <span class="hero-page-current" id="hero-page-current">1</span>
+        <span class="hero-page-divider">/</span>
+        <span class="hero-page-total">4</span>
+      </div>
+      <div class="hero-progress">
+        <div class="hero-progress-bar" id="hero-progress-bar"></div>
+      </div>
+      <div class="hero-nav">
+        <button class="hero-nav-btn" id="hero-prev" aria-label="前のスライド">←</button>
+        <button class="hero-nav-btn" id="hero-next" aria-label="次のスライド">→</button>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== MAIN CARD NAVIGATION ===== -->
+  <main class="main-content" id="main-content">
+
+    <!-- Primary Grid: About + Cards -->
+    <div class="card-grid">
+
+      <!-- About Card (Large) -->
+      <a href="#" class="nav-card card-about step-in-prepared" id="card-about">
+        <div class="card-inner">
+          <div class="card-text-area">
+            <h2 class="card-title">わたしたちを知る</h2>
+            <p class="card-description">
+              領域・チーム・歴史のこと<br>
+              スタジオ情報
+            </p>
+            <div class="card-actions">
+              <span class="card-arrow">→</span>
+              <span class="card-plus">＋</span>
+            </div>
+          </div>
+          <div class="card-image-area">
+            <img src="images/hero.png" alt="スタジオについて" loading="lazy">
+          </div>
+        </div>
+        <div class="card-colortip">
+          <span style="--tip-color: #00c8c8"></span>
+          <span style="--tip-color: #00d47e"></span>
+          <span style="--tip-color: #ff6b9d"></span>
+          <span style="--tip-color: #ff4757"></span>
+        </div>
+      </a>
+
+      <!-- Stationery Card -->
+      <a href="#" class="nav-card card-color step-in-prepared" id="card-design" style="--card-bg: #00c8c8; --delay: 0.1s">
+        <div class="card-inner">
+          <div class="card-text-area">
+            <h2 class="card-title card-title-large">デザイン</h2>
+            <p class="card-description">
+              学ぶ楽しさを届け、<br>
+              創る喜びを支える。
+            </p>
+            <div class="card-actions">
+              <span class="card-arrow">→</span>
+              <span class="card-plus">＋</span>
+            </div>
+          </div>
+        </div>
+        <div class="card-colortip">
+          <span style="--tip-color: #009ba0"></span>
+          <span style="--tip-color: #00d47e"></span>
+          <span style="--tip-color: #00e0ff"></span>
+        </div>
+      </a>
+
+      <!-- Furniture Card -->
+      <a href="#" class="nav-card card-color step-in-prepared" id="card-product" style="--card-bg: #00d47e; --delay: 0.2s">
+        <div class="card-inner">
+          <div class="card-text-area">
+            <h2 class="card-title card-title-large">プロダクト</h2>
+            <p class="card-description">
+              行動を探求し、<br>
+              個性と調和する。
+            </p>
+            <div class="card-actions">
+              <span class="card-arrow">→</span>
+              <span class="card-plus">＋</span>
+            </div>
+          </div>
+        </div>
+        <div class="card-colortip">
+          <span style="--tip-color: #00a85e"></span>
+          <span style="--tip-color: #00c8c8"></span>
+          <span style="--tip-color: #ffe066"></span>
+        </div>
+      </a>
+
+      <!-- Space Card -->
+      <a href="#" class="nav-card card-color step-in-prepared" id="card-space" style="--card-bg: #ff6b9d; --delay: 0.3s">
+        <div class="card-inner">
+          <div class="card-text-area">
+            <h2 class="card-title card-title-large">空間</h2>
+            <p class="card-description">
+              場の変化で、<br>
+              働きがいを高める。
+            </p>
+            <div class="card-actions">
+              <span class="card-arrow">→</span>
+              <span class="card-plus">＋</span>
+            </div>
+          </div>
+        </div>
+        <div class="card-colortip">
+          <span style="--tip-color: #e84577"></span>
+          <span style="--tip-color: #ff4757"></span>
+          <span style="--tip-color: #ffb6c1"></span>
+        </div>
+      </a>
+
+      <!-- E-commerce Card -->
+      <a href="#" class="nav-card card-color step-in-prepared" id="card-tech" style="--card-bg: #ff4757; --delay: 0.4s">
+        <div class="card-inner">
+          <div class="card-text-area">
+            <h2 class="card-title card-title-large">テクノロジー</h2>
+            <p class="card-description">
+              便利を超えて、<br>
+              時間を生み出す。
+            </p>
+            <div class="card-actions">
+              <span class="card-arrow">→</span>
+              <span class="card-plus">＋</span>
+            </div>
+          </div>
+        </div>
+        <div class="card-colortip">
+          <span style="--tip-color: #cc3344"></span>
+          <span style="--tip-color: #ff6b6b"></span>
+          <span style="--tip-color: #ff6b9d"></span>
+          <span style="--tip-color: #ffe066"></span>
+        </div>
+      </a>
+
+      <!-- Sidebar: Special + Magazine -->
+      <div class="sidebar-cards">
+        <!-- Curiosity Card -->
+        <a href="#" class="nav-card card-special step-in-prepared" id="card-curiosity" style="--delay: 0.15s">
+          <div class="card-inner">
+            <div class="special-card-content">
+              <h3 class="special-title">Curiosity is Form</h3>
+              <p class="special-subtitle">好奇心をカタチに</p>
+              <span class="card-arrow">→</span>
+            </div>
+            <div class="special-card-image">
+              <img src="images/stationery.png" alt="好奇心をカタチに" loading="lazy">
+            </div>
+          </div>
+        </a>
+
+        <!-- Magazine Card -->
+        <a href="#" class="nav-card card-magazine step-in-prepared" id="card-magazine" style="--delay: 0.25s">
+          <div class="card-inner">
+            <div class="magazine-text">
+              <h3 class="magazine-title">マガジン</h3>
+              <p class="magazine-subtitle">ワクワクを探して<br>みよう</p>
+            </div>
+            <div class="magazine-image">
+              <img src="images/magazine.png" alt="マガジン" loading="lazy">
+            </div>
+            <div class="card-actions">
+              <span class="card-arrow">→</span>
+              <span class="card-plus">＋</span>
+            </div>
+          </div>
+          <div class="card-colortip">
+            <span style="--tip-color: #00c8c8"></span>
+            <span style="--tip-color: #ff6b9d"></span>
+            <span style="--tip-color: #ffe066"></span>
+          </div>
+        </a>
+
+        <!-- Quick Links -->
+        <div class="quick-links step-in-prepared" style="--delay: 0.35s">
+          <a href="#" class="quick-link">
+            <span class="card-arrow">→</span>
+            <span>ニュース</span>
+          </a>
+          <a href="#" class="quick-link">
+            <span class="card-arrow">→</span>
+            <span>サステナビリティ</span>
+          </a>
+          <a href="#" class="quick-link">
+            <span class="card-arrow">→</span>
+            <span>採用情報</span>
+          </a>
+          <a href="#" class="quick-link">
+            <span class="card-arrow">→</span>
+            <span>お問い合わせ</span>
+          </a>
+        </div>
+      </div>
+
+    </div>
+
+    <!-- ===== NEWS SECTION ===== -->
+    <section class="news-section step-in-prepared" id="news-section">
+      <div class="news-header">
+        <h2 class="section-title">ニュースリリース</h2>
+        <a href="#" class="view-all">一覧 →</a>
+      </div>
+      <div class="news-tabs">
+        <button class="news-tab active" data-tab="release">ニュースリリース</button>
+        <button class="news-tab" data-tab="info">お知らせ</button>
+        <button class="news-tab" data-tab="important">重要なお知らせ</button>
+      </div>
+      <ul class="news-list" id="news-list">
+        <li class="news-item step-in-prepared" style="--delay: 0.1s">
+          <a href="#">
+            <time class="news-date">2026.04.27</time>
+            <span class="news-category">プレス</span>
+            <span class="news-title">新しいワークスペースのデザインコンセプトを発表</span>
+          </a>
+        </li>
+        <li class="news-item step-in-prepared" style="--delay: 0.2s">
+          <a href="#">
+            <time class="news-date">2026.04.24</time>
+            <span class="news-category">サステナビリティ</span>
+            <span class="news-title">東京オフィスで再生可能エネルギー100%を達成</span>
+          </a>
+        </li>
+        <li class="news-item step-in-prepared" style="--delay: 0.3s">
+          <a href="#">
+            <time class="news-date">2026.04.20</time>
+            <span class="news-category">受賞</span>
+            <span class="news-title">デザインアワード2026 グランプリを受賞</span>
+          </a>
+        </li>
+      </ul>
+    </section>
+
+    <!-- ===== SHOWCASE GALLERY ===== -->
+    <section class="showcase-section step-in-prepared" id="showcase">
+      <h2 class="section-title">ショーケース</h2>
+      <div class="showcase-grid">
+        <div class="showcase-item step-in-prepared" style="--delay: 0.1s">
+          <div class="showcase-image">
+            <img src="images/stationery.png" alt="デザインプロジェクト" loading="lazy">
+          </div>
+          <div class="showcase-overlay">
+            <h3>プロダクトデザイン</h3>
+            <p>文具シリーズ 2026</p>
+          </div>
+        </div>
+        <div class="showcase-item step-in-prepared" style="--delay: 0.2s">
+          <div class="showcase-image">
+            <img src="images/furniture.png" alt="家具プロジェクト" loading="lazy">
+          </div>
+          <div class="showcase-overlay">
+            <h3>空間デザイン</h3>
+            <p>コワーキングスペース</p>
+          </div>
+        </div>
+        <div class="showcase-item step-in-prepared" style="--delay: 0.3s">
+          <div class="showcase-image">
+            <img src="images/space.png" alt="空間プロジェクト" loading="lazy">
+          </div>
+          <div class="showcase-overlay">
+            <h3>イノベーション</h3>
+            <p>次世代ワークプレイス</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- ===== IMPORTANT NOTICES ===== -->
+  <aside class="notices step-in-prepared" id="notices">
+    <div class="notice-item">
+      <a href="#">
+        <span class="notice-text">なりすましメールにご注意ください</span>
+        <span class="notice-link">詳細 →</span>
+      </a>
+    </div>
+  </aside>
+
+  <!-- ===== FOOTER ===== -->
+  <footer class="site-footer" id="site-footer">
+    <div class="footer-grid">
+      <div class="footer-col">
+        <h4 class="footer-heading">わたしたちを知る</h4>
+        <ul class="footer-links">
+          <li><a href="#">領域の広がり</a></li>
+          <li><a href="#">チームとモノづくり</a></li>
+          <li><a href="#">価値観と歴史</a></li>
+          <li><a href="#">会社概要</a></li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <h4 class="footer-heading">デザイン</h4>
+        <ul class="footer-links">
+          <li><a href="#">カテゴリから選ぶ</a></li>
+          <li><a href="#">シリーズから選ぶ</a></li>
+          <li><a href="#">実績検索</a></li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <h4 class="footer-heading">プロダクト</h4>
+        <ul class="footer-links">
+          <li><a href="#">カテゴリから選ぶ</a></li>
+          <li><a href="#">ブランドから選ぶ</a></li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <h4 class="footer-heading">マガジン</h4>
+        <ul class="footer-links">
+          <li><a href="#">デザインのこと</a></li>
+          <li><a href="#">プロダクトのこと</a></li>
+          <li><a href="#">空間のこと</a></li>
+          <li><a href="#">スタジオのこと</a></li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <h4 class="footer-heading">ニュース</h4>
+        <ul class="footer-links">
+          <li><a href="#">ニュースリリース</a></li>
+          <li><a href="#">お知らせ</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <div class="footer-tagline">好奇心をカタチに</div>
+      <div class="footer-meta">
+        <a href="#">個人情報保護方針</a>
+        <a href="#">ご利用規約</a>
+        <a href="#">各種方針</a>
+      </div>
+      <p class="copyright">Copyright © Creative Studio. All rights reserved.</p>
+    </div>
+  </footer>
+
+  <script src="main.js"></script>
+</body>
+</html>
